@@ -37,7 +37,7 @@ Demonstrates the critical difference between vulnerable string-formatted queries
 ## 🚦 Getting Started
 1. **Clone the repository:**
    ```bash
-   git clone [https://github.com/yisakwondwosen/defensive-development-lab.git](https://github.com/your-username/defensive-development-lab.git)
+   git clone [ https://github.com/yisakwondwosen/defensive-development-lab.git ]
 
 ```
 
