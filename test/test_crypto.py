@@ -3,7 +3,7 @@ from modules.crypto_vault import hash_password, verify_password
 
 class TestAuthSecurity(unittest.TestCase):
     def test_password_hashing_integrity(self):
-        password = "EthiopiaTech2026!"
+        password = "EthiopiaTech2026!"  # nosec
         h_pass = hash_password(password)
         
         # Ensure we aren't storing plain text
