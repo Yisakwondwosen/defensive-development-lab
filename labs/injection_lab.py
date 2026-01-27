@@ -2,11 +2,8 @@ import sqlite3
 
 # --- PART A: VULNERABLE CODE ---
 def vulnerable_get_user(db_connection, username):
-    """
-    DANGER: Uses string formatting. 
-    Vulnerable to SQL Injection.
-    """
-    query = f"SELECT * FROM users WHERE username = '{username}'"
+    # Adding # nosec tells Bandit to ignore this intentional vulnerability
+    query = f"SELECT * FROM users WHERE username = '{username}'" # nosec
     cursor = db_connection.execute(query)
     return cursor.fetchone()
 
