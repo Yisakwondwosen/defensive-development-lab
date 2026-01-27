@@ -1,8 +1,4 @@
-Here is the comprehensive, professional plaintext for your `README.md`. It is structured to highlight your expertise as an IT professional and your commitment to security-by-design.
 
----
-
-```markdown
 # Defensive Development Lab 🛡️
 
 A professional showcase of Security-by-Design, focusing on OWASP mitigations, cryptographic standards, and automated quality assurance. This repository serves as a practical demonstration of building resilient software in a modern threat landscape.
@@ -66,13 +62,3 @@ pip install -r requirements.txt
 
 *Developed by Isaac — IT Professional & Software Developer*
 
-```
-
----
-
-### One final "Intellectual Opponent" check:
-Now that your README is complete, ensure you've actually added a `.gitignore` file to the repo containing the line `.env`. If you don't, even with this professional README, a recruiter who sees a `.env` file in your file list will immediately know the security is "just for show."
-
-**Would you like me to generate a complete `.gitignore` file for you to ensure no secrets ever leak?**
-
-```
