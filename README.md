@@ -3,17 +3,17 @@
 
 A professional showcase of Security-by-Design, focusing on OWASP mitigations, cryptographic standards, and automated quality assurance. This repository serves as a practical demonstration of building resilient software in a modern threat landscape.
 
-## 🚀 Project Overview
+## Project Overview
 The Defensive Development Lab is an educational and functional suite of modules designed to address common web vulnerabilities. It bridges the gap between functional code and "Production-Ready" secure infrastructure, specifically tailored for deployment on hardened VPS environments.
 
-## 🏗️ Security Architecture
+## Security Architecture
 This project follows the **Twelve-Factor App** methodology by strictly separating configuration (secrets) from code to prevent credential leakage.
 
 * **Secret Management:** Utilizes `.env` files for localized secrets (excluded from version control).
 * **Automated Setup:** Includes `scripts/setup_env.sh` to automate the generation of cryptographically secure keys (AES-256) for local development.
 * **Fail-Fast Design:** The system is engineered to refuse execution if critical security environment variables are missing.
 
-## 🔒 Key Security Modules
+## Key Security Modules
 
 ### 1. Injection Prevention (OWASP A03:2021)
 Demonstrates the critical difference between vulnerable string-formatted queries and secure **Parameterized Queries**. 
